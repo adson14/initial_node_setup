@@ -10,7 +10,6 @@
     "rootDir": "src",
     "moduleResolution": "node",
     // "baseUrl": "src",
-    "forceconsistentCasingInFileNames": true,
     // "paths": {
     //   "@/*": ["*"],
     // },
