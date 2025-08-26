@@ -10,7 +10,9 @@
     "start:dev": "nodemon --watch 'src/' --exec 'ts-node src/index.ts' -e ts",
     "prepare": "husky",
     "ck": "eslint 'src/**' && prettier --check 'src/**'",
-    "test:push": "yarn test --coverage"
+    "test:push": "yarn test --coverage",
+    "start": "node dist/index.js",
+    "build": "tsc"
   },
   "keywords": [],
   "author": "",
