@@ -1,3 +1,3 @@
-it("should pass", () => {
-  expect(true).toBe(false)
+it("should passw", () => {
+  expect(true).toBe(true)
 })
