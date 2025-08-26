@@ -5,5 +5,5 @@ yarn ck || { echo 'Code style check failed. Please fix the issues before committ
 echo 'Code style check complete.'
 
 echo 'Running tests...'
-yarn test || { echo 'Tests failed. Please fix the issues before committing.'; exit 1; }
+yarn test:push || { echo 'Tests failed. Please fix the issues before committing.'; exit 1; }
 echo 'All tests passed.'

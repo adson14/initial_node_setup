@@ -9,7 +9,8 @@
     "test:staged": "yarn  test --findRelatedTests",
     "start:dev": "nodemon --watch 'src/' --exec 'ts-node src/index.ts' -e ts",
     "prepare": "husky",
-    "ck": "eslint 'src/**' && prettier --check 'src/**'"
+    "ck": "eslint 'src/**' && prettier --check 'src/**'",
+    "test:push": "yarn test --coverage"
   },
   "keywords": [],
   "author": "",
